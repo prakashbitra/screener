@@ -1,11 +1,4 @@
 {
-    "india": [
-        {
-            "ticker": "RELIANCE.NS",
-            "entry": 1236.5,
-            "sl": 1222.0999755859375,
-            "target": 1261.23
-        }
-    ],
+    "india": [],
     "usa": []
 }
